@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Administrador - Rexha Financiera</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: #f1f5f9; /* slate-100 */
+        }
+        .brand-text { color: #047857; } /* Verde oscuro para el nombre de la marca */
+        .form-input {
+            border: 1px solid #cbd5e1; /* slate-300 */
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .form-input:focus {
+            border-color: #059669; /* brand-green */
+            box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.3);
+            outline: none;
+        }
+        .primary-button {
+            background-color: #059669; /* Verde esmeralda */
+            color: white;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        .primary-button:hover {
+            background-color: #047857; /* Verde más oscuro */
+            transform: translateY(-1px);
+        }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-green': '#059669',
+              'brand-green-dark': '#047857',
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="flex items-center justify-center min-h-screen px-4 py-8">
+    <div class="bg-white p-8 sm:p-10 md:p-12 rounded-xl shadow-2xl w-full max-w-md">
+        <div class="text-center mb-8">
+            <a href="index.html" class="text-3xl sm:text-4xl font-extrabold brand-text inline-block mb-2">Financiera Rexha</a>
+            <h2 class="text-xl text-slate-600 font-medium">Acceso al Panel de Administración</h2>
+        </div>
+
+        <!--
+            NOTA PARA EL DESARROLLADOR:
+            Este es un formulario HTML para el login. Para que funcione y valide credenciales
+            contra tu base de datos MySQL , necesario crear un banckend para que funcione correctamente 
+        -->
+        <form id="loginForm" action="procesar_login.php" method="POST"> <div class="mb-5">
+                <label for="username" class="block text-sm font-medium text-slate-700 mb-1">Usuario</label>
+                <div class="relative">
+                    <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none">
+                        <i class="fas fa-user text-slate-400"></i>
+                    </span>
+                    <input type="text" id="username" name="username" class="form-input w-full pl-10 pr-4 py-2.5 rounded-lg text-sm" placeholder="Tu nombre de usuario" required>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <label for="password" class="block text-sm font-medium text-slate-700 mb-1">Contraseña</label>
+                 <div class="relative">
+                    <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none">
+                        <i class="fas fa-lock text-slate-400"></i>
+                    </span>
+                    <input type="password" id="password" name="password" class="form-input w-full pl-10 pr-4 py-2.5 rounded-lg text-sm" placeholder="Tu contraseña" required>
+                </div>
+            </div>
+
+            <div id="login-message" class="mb-4 text-center text-sm"></div> <div class="mb-6">
+                <button type="submit" class="w-full primary-button font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 text-base">
+                    Ingresar al Panel
+                </button>
+            </div>
+
+            <p class="text-center text-sm text-slate-500">
+                <a href="index.html" class="hover:underline text-brand-green"><i class="fas fa-arrow-left mr-1"></i> Volver a la página de inicio</a>
+            </p>
+        </form>
+    </div>
+
+    <script>
+        // Simulación de login (reemplazar con lógica real de backend)
+        const loginForm = document.getElementById('loginForm');
+        const loginMessage = document.getElementById('login-message');
+
+        if (loginForm) {
+            loginForm.addEventListener('submit', function(e) {
+                e.preventDefault(); // Prevenir envío real para esta demo
+                const username = document.getElementById('username').value;
+
+                // Simulación de lógica de login
+                if (username === "admin" && document.getElementById('password').value === "password") {
+                    loginMessage.innerHTML = '<p class="text-green-600">Login exitoso (simulación). Redirigiendo...</p>';
+                    // Aquí redirigirías al panel de administración real
+                    // window.location.href = "/admin/dashboard.php";
+                } else {
+                    loginMessage.innerHTML = '<p class="text-red-600">Usuario o contraseña incorrectos (simulación).</p>';
+                }
+                setTimeout(() => { loginMessage.innerHTML = ''; }, 3000);
+            });
+        }
+    </script>
+</body>
+</html>

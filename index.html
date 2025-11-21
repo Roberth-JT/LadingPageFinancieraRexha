@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rexha Financiera - Soluciones Confiables</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-green': '#059669',
+              'brand-green-dark': '#047857',
+              'brand-blue': '#0ea5e9',
+              'brand-blue-dark': '#0284c7',
+              'neutral-light': '#f8fafc',
+              'neutral-text': '#334155',
+              'neutral-text-light': '#64748b',
+            }
+          }
+        }
+      };
+    </script>
+</head>
+<body class="bg-neutral-light text-neutral-text">
+
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-3xl font-extrabold brand-text flex items-center">
+                      Financiera Rexha
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-7">
+                    <a href="index.html" class="text-brand-green font-semibold border-b-2 border-brand-green px-3 py-2 text-base transition-colors duration-300">Inicio</a>
+                    <a href="prestamos.html" class="text-neutral-text-light hover:text-brand-green font-medium px-3 py-2 rounded-md text-base transition-colors duration-300">Préstamos</a>
+                    <a href="ahorros.html" class="text-neutral-text-light hover:text-brand-green font-medium px-3 py-2 rounded-md text-base transition-colors duration-300">Ahorros</a>
+                    <a href="contacto.html" class="text-neutral-text-light hover:text-brand-green font-medium px-3 py-2 rounded-md text-base transition-colors duration-300">Contacto</a>
+                    <a href="login.html" class="ml-4 primary-button font-medium px-5 py-2.5 rounded-full text-sm shadow-md">Admin</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-neutral-text-light hover:text-brand-green hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-brand-green transition-colors duration-300">
+                        <span class="sr-only">Abrir menú principal</span>
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="bg-emerald-50 text-brand-green block px-3 py-2 rounded-md text-base font-medium">Inicio</a>
+                <a href="prestamos.html" class="text-neutral-text-light hover:bg-gray-100 hover:text-brand-green block px-3 py-2 rounded-md text-base font-medium">Préstamos</a>
+                <a href="ahorros.html" class="text-neutral-text-light hover:bg-gray-100 hover:text-brand-green block px-3 py-2 rounded-md text-base font-medium">Ahorros</a>
+                <a href="contacto.html" class="text-neutral-text-light hover:bg-gray-100 hover:text-brand-green block px-3 py-2 rounded-md text-base font-medium">Contacto</a>
+                <a href="login.html" class="bg-brand-green text-white hover:bg-brand-green-dark block px-3 py-2 rounded-md text-base font-medium text-center mt-2">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-white relative">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-48 text-center relative z-20">
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-6 tracking-tight animate-fade-in-up">
+      Tu Futuro Financiero, <br class="hidden md:inline"><span class="text-emerald-300">Simplificado.</span>
+    </h1>
+    <p class="text-lg md:text-xl text-emerald-100 mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in-up animation-delay-300">
+      Bienvenido a Rexha Financiera. Te ofrecemos soluciones claras y confiables para tus préstamos y ahorros. Alcanza tus metas con nosotros.
+    </p>
+    <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 animate-fade-in-up animation-delay-600">
+      <a href="prestamos.html" class="primary-button font-semibold py-3 px-8 rounded-full text-lg shadow-xl w-full sm:w-auto">Ver Préstamos</a>
+      <a href="ahorros.html" class="secondary-button font-semibold py-3 px-8 rounded-full text-lg shadow-xl w-full sm:w-auto">Explorar Ahorros</a>
+    </div>
+  </div>
+</header>
+
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-brand-green font-semibold text-sm uppercase tracking-wider">Nuestros Productos</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">¿Qué necesitas hoy?</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+                <a href="prestamos.html" class="service-card bg-white p-8 rounded-3xl shadow-xl border border-gray-100 group block">
+                    <div class="flex items-start mb-5">
+                        <div class="p-4 rounded-full section-icon-bg-prestamos mr-5">
+                            <i class="fas fa-hand-holding-dollar text-3xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-semibold text-slate-900">Préstamos a tu Medida</h3>
+                            <p class="text-sm text-neutral-text-light mt-1">Soluciones de financiamiento flexibles.</p>
+                        </div>
+                    </div>
+                    <p class="text-neutral-text mb-6 text-base leading-relaxed">
+                        Impulsa tus proyectos personales o de negocio con nuestras opciones de financiamiento flexibles y tasas competitivas.
+                    </p>
+                    <span class="font-semibold text-brand-green flex items-center group-hover:underline">Saber más <i class="fas fa-arrow-right ml-2 text-sm transition-transform group-hover:translate-x-1"></i></span>
+                </a>
+
+                <a href="ahorros.html" class="service-card bg-white p-8 rounded-3xl shadow-xl border border-gray-100 group block">
+                    <div class="flex items-start mb-5">
+                        <div class="p-4 rounded-full section-icon-bg-ahorros mr-5">
+                           <i class="fas fa-piggy-bank text-3xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-semibold text-slate-900">Ahorros que Crecen</h3>
+                            <p class="text-sm text-neutral-text-light mt-1">Planes diseñados para tu tranquilidad.</p>
+                        </div>
+                    </div>
+                    <p class="text-neutral-text mb-6 text-base leading-relaxed">
+                        Construye un futuro seguro y haz crecer tu capital con nuestros planes de ahorro diseñados para tu tranquilidad.
+                    </p>
+                    <span class="font-semibold text-brand-blue flex items-center group-hover:underline">Descubrir planes <i class="fas fa-arrow-right ml-2 text-sm transition-transform group-hover:translate-x-1"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-brand-green font-semibold text-sm uppercase tracking-wider">Nuestros Clientes Hablan</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Historias de éxito real</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 transform transition-transform duration-300 hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Testimonio 1" class="w-14 h-14 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Ana Morales</h4>
+                            <p class="text-sm text-neutral-text-light">Emprendedora local</p>
+                        </div>
+                    </div>
+                    <p class="text-neutral-text italic leading-relaxed">"Gracias a Rexha Financiera, pude obtener el préstamo que necesitaba para expandir mi negocio. El proceso fue increíblemente rápido y sencillo."</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 transform transition-transform duration-300 hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=761&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Testimonio 2" class="w-14 h-14 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Carlos Soto</h4>
+                            <p class="text-sm text-neutral-text-light">Profesional independiente</p>
+                        </div>
+                    </div>
+                    <p class="text-neutral-text italic leading-relaxed">"Los planes de ahorro de Rexha me han ayudado a construir mi fondo de emergencia sin darme cuenta. Su equipo de asesores es muy profesional."</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 transform transition-transform duration-300 hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Testimonio 3" class="w-14 h-14 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Sofía Ramos</h4>
+                            <p class="text-sm text-neutral-text-light">Estudiante</p>
+                        </div>
+                    </div>
+                    <p class="text-neutral-text italic leading-relaxed">"Me gustó la transparencia y la amabilidad con la que me trataron. Recomendaría Rexha Financiera a cualquiera que busque una solución confiable."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-neutral-light">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                 <span class="text-brand-green font-semibold text-sm uppercase tracking-wider">Confianza y Soporte</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">¿Por qué Rexha Financiera?</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <div class="inline-block p-4 bg-emerald-100 text-brand-green rounded-full mb-4 text-3xl transform transition-transform duration-300 hover:scale-110">
+                        <i class="fas fa-thumbs-up"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-slate-800 mb-2">Procesos Sencillos</h3>
+                    <p class="text-neutral-text-light text-base">Solicitudes ágiles y transparentes, sin complicaciones.</p>
+                </div>
+                <div class="p-6">
+                    <div class="inline-block p-4 bg-emerald-100 text-brand-green rounded-full mb-4 text-3xl transform transition-transform duration-300 hover:scale-110">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-slate-800 mb-2">Asesoría Personalizada</h3>
+                    <p class="text-neutral-text-light text-base">Te acompañamos en cada paso para encontrar la mejor solución.</p>
+                </div>
+                <div class="p-6">
+                    <div class="inline-block p-4 bg-emerald-100 text-brand-green rounded-full mb-4 text-3xl transform transition-transform duration-300 hover:scale-110">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-slate-800 mb-2">Seguridad y Confianza</h3>
+                    <p class="text-neutral-text-light text-base">Operamos con los más altos estándares de seguridad para tu tranquilidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-300 pt-16 pb-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-8 mb-10">
+                <div class="md:col-span-4">
+                    <a href="index.html" class="text-3xl font-extrabold text-white flex items-center mb-3">
+                        <i class="fas fa-chart-line text-4xl mr-2 text-brand-green"></i> Financiera Rexha.
+                    </a>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Tu aliado financiero para un futuro próspero. Contáctanos para más información.</p>
+                     <div class="mt-5 flex space-x-4">
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-linkedin-in text-xl"></i></a>
+                    </div>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="text-base font-semibold text-slate-100 mb-4 uppercase tracking-wider">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="prestamos.html" class="text-slate-400 hover:text-brand-green transition-colors">Préstamos</a></li>
+                        <li><a href="ahorros.html" class="text-slate-400 hover:text-brand-green transition-colors">Ahorros</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="text-base font-semibold text-slate-100 mb-4 uppercase tracking-wider">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-slate-400 hover:text-brand-green transition-colors">Términos y Condiciones</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-brand-green transition-colors">Política de Privacidad</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-brand-green transition-colors">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="text-base font-semibold text-slate-100 mb-4 uppercase tracking-wider">Contacto</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><i class="fas fa-envelope mr-2 text-brand-green"></i> <a href="mailto:contacto@rexha.com" class="text-slate-400 hover:text-brand-green transition-colors">contacto@rexha.com</a></li>
+                        <li><i class="fab fa-whatsapp mr-2 text-brand-green"></i> <a href="https://wa.me/TUNUMERODEWHATSAPP" target="_blank" class="text-slate-400 hover:text-brand-green transition-colors">+51 TUNUMERODEWHATSAPP</a> </li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-brand-green"></i> <span class="text-slate-400">Av. Ejemplo 123, Cajamarca, Perú</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-sm text-slate-500">
+                <p>&copy; <span id="currentYear"></span> Rexha Financiera. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/TUNUMERODEWHATSAPP" target="_blank" class="whatsapp-button" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Script para menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = mobileMenuButton.querySelector('i');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenuIcon.classList.remove('fa-times');
+                mobileMenuIcon.classList.add('fa-bars');
+            } else {
+                mobileMenuIcon.classList.remove('fa-bars');
+                mobileMenuIcon.classList.add('fa-times');
+            }
+        });
+
+        // Script para año actual en footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

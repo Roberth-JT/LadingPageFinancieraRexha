@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Préstamos - Rexha Financiera</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .brand-text { color: #047857; }
+        .primary-button { background-color: #059669; color: white; transition: background-color 0.3s ease, transform 0.2s ease; }
+        .primary-button:hover { background-color: #047857; transform: translateY(-2px); }
+        .whatsapp-button { position: fixed; bottom: 25px; right: 25px; background-color: #25D366; color: white; padding: 12px 15px; border-radius: 50%; box-shadow: 0 5px 15px rgba(0,0,0,0.2); font-size: 28px; z-index: 1000; transition: transform 0.3s ease, background-color 0.3s ease; }
+        .whatsapp-button:hover { transform: scale(1.1); background-color: #1DAE52; }
+        /* Estilo para el header de la página de préstamos */
+        .page-header-prestamos {
+        background: linear-gradient(rgba(8, 31, 24, 0.7), rgba(5, 150, 105, 0.5)), url('https://images.pexels.com/photos/8292854/pexels-photo-8292854.jpeg');
+        background-size: cover;
+        background-position: center center;
+    }
+        .active-nav-link { color: #059669; border-bottom: 2px solid #059669; }
+         /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #059669; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #047857; }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-green': '#059669',
+              'brand-green-dark': '#047857',
+              'neutral-light': '#f8fafc',
+              'neutral-text': '#334155',
+              'neutral-text-light': '#64748b',
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-neutral-light text-neutral-text">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-3xl font-extrabold brand-text">Financiera Rexha</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-7">
+                    <a href="index.html" class="text-neutral-text-light hover:text-brand-green font-medium px-3 py-2 rounded-md text-base">Inicio</a>
+                    <a href="prestamos.html" class="active-nav-link font-semibold px-3 py-2 text-base">Préstamos</a>
+                    <a href="ahorros.html" class="text-neutral-text-light hover:text-brand-green font-medium px-3 py-2 rounded-md text-base">Ahorros</a>
+                    <a href="contacto.html" class="text-neutral-text-light hover:text-brand-green font-medium px-3 py-2 rounded-md text-base">Contacto</a>
+                    <a href="login.html" class="ml-4 primary-button font-medium px-5 py-2.5 rounded-lg text-sm">Admin</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-neutral-text-light hover:text-brand-green hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-brand-green">
+                        <span class="sr-only">Abrir menú principal</span><i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="text-neutral-text-light hover:bg-gray-100 hover:text-brand-green block px-3 py-2 rounded-md text-base font-medium">Inicio</a>
+                <a href="prestamos.html" class="bg-emerald-50 text-brand-green block px-3 py-2 rounded-md text-base font-medium">Préstamos</a>
+                <a href="ahorros.html" class="text-neutral-text-light hover:bg-gray-100 hover:text-brand-green block px-3 py-2 rounded-md text-base font-medium">Ahorros</a>
+                <a href="contacto.html" class="text-neutral-text-light hover:bg-gray-100 hover:text-brand-green block px-3 py-2 rounded-md text-base font-medium">Contacto</a>
+                <a href="login.html" class="bg-brand-green text-white hover:bg-brand-green-dark block px-3 py-2 rounded-md text-base font-medium text-center mt-2">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header-prestamos text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block p-4 bg-white bg-opacity-20 text-white rounded-full mb-6 text-5xl backdrop-blur-sm">
+                <i class="fas fa-hand-holding-dollar"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight">Préstamos Flexibles para Ti</h1>
+            <p class="text-lg md:text-xl mt-4 max-w-2xl mx-auto text-gray-200">Encuentra la solución de financiamiento que necesitas para alcanzar tus metas personales o impulsar tu negocio.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="bg-white p-6 sm:p-8 md:p-12 rounded-xl shadow-xl">
+            <h2 class="text-3xl font-bold text-slate-900 mb-10 text-center">Nuestras Opciones de Préstamo</h2>
+            <div class="space-y-12">
+                <div class="grid md:grid-cols-2 gap-8 items-center bg-emerald-50 p-6 rounded-lg shadow-sm">
+                    <img src="imagenes/prestamos-negocio.png" alt="Préstamos para Negocio" class="rounded-lg shadow-md">
+                    <div>
+                        <h3 class="text-2xl font-bold text-emerald-700">Préstamos para Negocio</h3>
+                        <p class="mt-2 text-emerald-900">Impulsa el crecimiento de tu empresa con financiamiento flexible y tasas competitivas.</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 items-center bg-emerald-50 p-6 rounded-lg shadow-sm">
+                    <img src="imagenes/prestamos-personales.png" alt="Préstamos Personales" class="rounded-lg shadow-md">
+                    <div>
+                        <h3 class="text-2xl font-bold text-emerald-700">Préstamos Personales</h3>
+                        <p class="mt-2 text-emerald-900">Obtén el dinero que necesitas para tus proyectos personales, desde un viaje hasta la consolidación de deudas.</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 items-center bg-emerald-50 p-6 rounded-lg shadow-sm">
+                    <img src="imagenes/prestamos-fondo.png" alt="Fondo de Préstamo" class="rounded-lg shadow-md">
+                    <div>
+                        <h3 class="text-2xl font-bold text-emerald-700">Fondo de Préstamo</h3>
+                        <p class="mt-2 text-emerald-900">Accede a un fondo de capital para cubrir gastos inesperados o aprovechar oportunidades financieras de último momento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="whatsapp-button">
+        <a href="https://wa.me/XXXXXXXXXX" target="_blank" aria-label="Contacta por WhatsApp" class="flex items-center justify-center h-full">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <footer class="bg-slate-900 text-slate-300 py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold brand-text mb-4">Financiera Rexha</h3>
+                    <p class="text-sm">Tu futuro financiero comienza aquí. Confiabilidad y seguridad en cada paso.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Mapa del Sitio</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-brand-green">Inicio</a></li>
+                        <li><a href="prestamos.html" class="hover:text-brand-green">Préstamos</a></li>
+                        <li><a href="ahorros.html" class="hover:text-brand-green">Ahorros</a></li>
+                        <li><a href="contacto.html" class="hover:text-brand-green">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Productos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-brand-green">Préstamos Personales</a></li>
+                        <li><a href="#" class="hover:text-brand-green">Préstamos para Negocio</a></li>
+                        <li><a href="#" class="hover:text-brand-green">Ahorro Programado</a></li>
+                        <li><a href="#" class="hover:text-brand-green">Ahorro Flexible</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Contacto</h4>
+                    <p class="text-sm">Dirección: Av. Principal 123, Ciudad</p>
+                    <p class="text-sm mt-1">Teléfono: +51 987 654 321</p>
+                    <p class="text-sm mt-1">Email: info@rexhafinanciera.pe</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-700 mt-8 pt-6 text-center text-sm">
+                <p>&copy; 2025 Financiera Rexha. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
